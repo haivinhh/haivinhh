@@ -27,6 +27,10 @@ A live production distributed task management and real-time collaboration platfo
   - **Concurrency & Sync:** PostgreSQL `pg_advisory_xact_lock` for 1-1 DM deduplication, atomic `updateMany` invitation claims, and **Redis 7 Pub/Sub** with a 15-minute reconciliation cron.
   - **Mobile PWA Web Push:** Free **RFC 8292 VAPID** push delivery (iOS 16.4+, Android, Desktop) with deep-linking, per-room mute + `@mention` override, and logout unsubscribe/login rebind safeguards.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VNH-TMS/.github/main/profile/vnh-tms-flow.svg" width="100%" alt="VNH-TMS Animated Architecture Flow" />
+</p>
+
 ### Core Services
 
 | Service | Focus |
@@ -81,4 +85,5 @@ A live production distributed task management and real-time collaboration platfo
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5466,100:162c42&height=90&section=footer" width="100%" alt="Footer" />
 </p>
+
 
