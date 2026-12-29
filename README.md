@@ -74,11 +74,6 @@ A live production distributed task management and real-time collaboration platfo
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=haivinhh&show_icons=true&hide_border=true&bg_color=162c42&title_color=e6bf73&icon_color=c99432&text_color=e6edf3" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=haivinhh&layout=compact&hide_border=true&bg_color=162c42&title_color=e6bf73&text_color=e6edf3" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=haivinhh&background=162c42&border=2b5466&stroke=2b5466&ring=c99432&fire=e6bf73&currStreakLabel=e6bf73&sideLabels=d6e2ec&currStreakNum=ffffff&sideNums=ffffff&dates=9eb4c4" alt="GitHub Streak" />
 </p>
 
@@ -86,3 +81,4 @@ A live production distributed task management and real-time collaboration platfo
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5466,100:162c42&height=90&section=footer" width="100%" alt="Footer" />
 </p>
+
