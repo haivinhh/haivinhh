@@ -55,7 +55,7 @@ A live production distributed task management and real-time collaboration platfo
 
 ## Other Projects
 
-- **Phone Case E-commerce Website** — Full-stack store with online payment, cart, order tracking, and RBAC admin panel (`React`, `Redux`, `Node.js`, `JWT`, `SQL`) · [Frontend](https://github.com/haivinhh/FE-LVTN) · [Backend](https://github.com/haivinhh/BE-LVTN)
+- **Phone Case E-commerce Website** — Full-stack store with online payment, cart, order tracking, and RBAC admin panel (`React`, `Redux`, `Node.js`, `JWT`, `SQL`) · [Frontend](https://github.com/haivinhh/haivinh_fe_lvtn) · [Backend](https://github.com/haivinhh/BE_LVTN)
 - **Face Recognition Login (Haar Cascade)** — Facial-recognition login prototype using Python, OpenCV, and Haar Cascade Classifier · [Repository](https://github.com/haivinhh/login-with-face-recognition-cascade)
 
 ---
@@ -63,3 +63,4 @@ A live production distributed task management and real-time collaboration platfo
 ## GitHub Activity
 
 ![haivinhh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=haivinhh&show_icons=true&hide_border=true&title_color=162c42&icon_color=c99432&text_color=243038)
+
