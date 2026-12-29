@@ -1,7 +1,7 @@
 ﻿# Hi, I'm Nguyen Hai Vinh
 
 **Software Developer · Backend & Fullstack Systems**  
-Ho Chi Minh City, Vietnam · [haivinh555@gmail.com](mailto:haivinh555@gmail.com)
+Ho Chi Minh City, Vietnam
 
 I design, build, and deploy secure, production-ready web systems end-to-end — from **microservices architecture** and **PostgreSQL concurrency control** to **real-time collaboration** and **Docker/Linux deployment**.
 
@@ -63,4 +63,5 @@ A live production distributed task management and real-time collaboration platfo
 ## GitHub Activity
 
 ![haivinhh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=haivinhh&show_icons=true&hide_border=true&title_color=162c42&icon_color=c99432&text_color=243038)
+
 
